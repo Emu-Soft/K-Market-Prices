@@ -20,7 +20,7 @@ import (
 	"fyne.io/systray"
 )
 
-const Version = "0.3.0"
+const Version = "0.4.0"
 
 //go:embed icon.ico
 var iconICO []byte
