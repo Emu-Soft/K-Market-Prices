@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "region": "us",
+ "ruleset": 1,
+ "t": 1797703440,
+ "sha256": "df375bbe5039cfe98d440dd66033122c7c59b57304a6e697c3d609f468facc78",
+ "bytes": 446421,
+ "houses": {
+  "110": {
+   "faction": "Alliance",
+   "items": 7315,
+   "listings": 214684
+  },
+  "113": {
+   "faction": "Horde",
+   "items": 7283,
+   "listings": 225083
+  },
+  "116": {
+   "faction": "Blackwater",
+   "items": 3823,
+   "listings": 28362
+  }
+ }
+}
